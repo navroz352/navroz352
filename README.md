@@ -9,7 +9,7 @@
 ---
 
 ### 👨‍💻 Men haqimda
-Men **Navro'zbek**, innovatsion yechimlar yaratishga ishtiyoqi baland bo'lgan **Backend dasturchiman**. Hozirda IT sohasida tahsil olmoqdaman va server tomonlama murakkab loyihalar ustida ishlashni yaxshi ko'raman.
+Men **Navro'zbek**, innovatsion yechimlar yaratishga ishtiyoqi baland bo'lgan **Backend dasturchiman**. Hozirda IT sohasida tahsil olmoqdaman va dasturlashni Yaxshi ko'raman.
 
 * 🌍 Men **O'zbekistondanman**.
 * 🔭 Hozirda **Backend (Python)** yo'nalishida chuqur bilim olmoqdaman.
@@ -45,10 +45,10 @@ Men **Navro'zbek**, innovatsion yechimlar yaratishga ishtiyoqi baland bo'lgan **
 ### 📫 Men bilan bog'laning:
 
 <div align="left">
-  <a href="https://t.me/your_username" target="_blank">
+  <a href="https://t.me/allamov_009" target="_blank">
     <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
   </a>
-  <a href="mailto:your_email@gmail.com" target="_blank">
+  <a href="mailto:itparck@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </div>
